@@ -1,0 +1,21 @@
+﻿Test Case ID,Scenario,Precondition,Test Data,Steps,Expected Result,Test Type,Priority,Severity,Automation Candidate
+TC_LOGIN_001,Valid login,Registered user exists,testuser / Password@123,Open Login; enter username; enter password; click Login,User is authenticated and redirected appropriately,Functional / Positive,High,Critical,Yes
+TC_LOGIN_002,Invalid username,Login page available,invaliduser / Password@123,Enter invalid username and valid password; click Login,Login fails and error is displayed,Functional / Negative,High,High,Yes
+TC_LOGIN_003,Invalid password,Login page available,testuser / WrongPassword,Enter valid username and invalid password; click Login,Login fails and error is displayed,Functional / Negative,High,High,Yes
+TC_LOGIN_004,Both invalid,Login page available,invaliduser / WrongPassword,Enter invalid username and password; click Login,Login fails without authentication,Functional / Negative,High,High,Yes
+TC_LOGIN_005,Empty username,Login page available,Empty / Password@123,Leave username empty; enter password; click Login,Username required validation is displayed,Validation,High,Medium,Yes
+TC_LOGIN_006,Empty password,Login page available,testuser / Empty,Enter username; leave password empty; click Login,Password required validation is displayed,Validation,High,Medium,Yes
+TC_LOGIN_007,Both fields empty,Login page available,Empty / Empty,Leave both fields empty; click Login,Required-field validation is displayed,Validation,High,Medium,Yes
+TC_LOGIN_008,Password masking,Login page available,Password@123,Enter password,Password is masked,Security / UI,High,High,Yes
+TC_LOGIN_009,Forgot Password,Login page available,N/A,Click Forgot Password,Recovery page opens,Functional,Medium,Medium,Yes
+TC_LOGIN_010,Leading/trailing spaces,Login page available, testuser  / Password@123,Enter username with spaces and submit,Behavior follows specified trimming/validation rule,Validation,Medium,Medium,Yes
+TC_LOGIN_011,Username case handling,Login page available,TESTUSER / Password@123,Enter different username case and submit,Behavior follows requirement,Functional,Medium,Medium,Yes
+TC_LOGIN_012,Special characters,Login page available,test@user / Pass@123!,Enter special characters and submit,Input is handled without application error,Validation / Security,Medium,Medium,Yes
+TC_LOGIN_013,Below minimum username,Minimum is 5,abcd / Password@123,Enter 4-character username,Input rejected/validated,Boundary,Medium,Medium,Yes
+TC_LOGIN_014,Minimum username,Minimum is 5,abcde / Password@123,Enter 5-character username,Input accepted according to requirement,Boundary,Medium,Low,Yes
+TC_LOGIN_015,Maximum username,Maximum is 30,30-character username,Enter 30-character username,Input accepted according to requirement,Boundary,Medium,Low,Yes
+TC_LOGIN_016,Above maximum username,Maximum is 30,31-character username,Enter 31-character username,Input rejected/validated,Boundary,Medium,Medium,Yes
+TC_LOGIN_017,Sensitive error handling,Login page available,invaliduser / WrongPassword,Submit invalid credentials,Response does not unnecessarily reveal sensitive authentication information,Security,High,High,Maybe
+TC_LOGIN_018,Repeated failed attempts,Security policy defined,Invalid credentials repeatedly,Submit invalid credentials multiple times,Rate-limit/account behavior follows security requirement,Security,High,Critical,Maybe
+TC_LOGIN_019,Login button,Login page available,Valid input,Enter valid data and click Login,Button performs login action,UI / Functional,Medium,Medium,Yes
+TC_LOGIN_020,Keyboard navigation,Login page available,Valid input,Navigate with keyboard and submit,Keyboard behavior follows requirement,UI / Accessibility,Medium,Low,Maybe

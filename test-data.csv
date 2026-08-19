@@ -1,0 +1,13 @@
+﻿Data ID,Data Type,Username,Password,Purpose,Expected Behavior
+TD001,Valid,testuser,Password@123,Registered account,Should authenticate
+TD002,Invalid Username,invaliduser,Password@123,Unknown username,Should fail
+TD003,Invalid Password,testuser,WrongPassword,Wrong password,Should fail
+TD004,Both Invalid,invaliduser,WrongPassword,Both invalid,Should fail
+TD005,Empty Username,,Password@123,Username missing,Validation
+TD006,Empty Password,testuser,,Password missing,Validation
+TD007,Both Empty,,,Both missing,Validation
+TD008,Special Characters,test@user,Pass@123!,Special characters,Validate safely
+TD009,Below Boundary,abcd,Password@123,4 characters,Invalid if minimum is 5
+TD010,Minimum Boundary,abcde,Password@123,5 characters,Valid if minimum is 5
+TD011,Maximum Boundary,123456789012345678901234567890,Password@123,30 characters,Valid if maximum is 30
+TD012,Above Boundary,1234567890123456789012345678901,Password@123,31 characters,Invalid if maximum is 30

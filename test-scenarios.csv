@@ -1,0 +1,21 @@
+﻿Scenario ID,Scenario,Category,Priority
+TS_LOGIN_001,Login page loads,UI,High
+TS_LOGIN_002,Username field displayed,UI,Medium
+TS_LOGIN_003,Password field displayed,UI,Medium
+TS_LOGIN_004,Login button displayed,UI,Medium
+TS_LOGIN_005,Forgot Password displayed,UI,Medium
+TS_LOGIN_006,Valid credentials login,Positive / Functional,Critical
+TS_LOGIN_007,Invalid username,Negative / Functional,High
+TS_LOGIN_008,Invalid password,Negative / Functional,High
+TS_LOGIN_009,Both credentials invalid,Negative / Functional,High
+TS_LOGIN_010,Empty username,Validation,High
+TS_LOGIN_011,Empty password,Validation,High
+TS_LOGIN_012,Both fields empty,Validation,High
+TS_LOGIN_013,Password masking,Security / UI,High
+TS_LOGIN_014,Leading/trailing spaces,Validation,Medium
+TS_LOGIN_015,Case sensitivity,Functional,Medium
+TS_LOGIN_016,Special characters,Validation / Security,Medium
+TS_LOGIN_017,Username boundary length,Boundary,Medium
+TS_LOGIN_018,Password boundary length,Boundary,Medium
+TS_LOGIN_019,Forgot Password navigation,Functional,Medium
+TS_LOGIN_020,Repeated failed login behavior,Security,High

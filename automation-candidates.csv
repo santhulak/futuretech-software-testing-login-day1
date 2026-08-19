@@ -1,0 +1,10 @@
+﻿Test Case ID,Test Area,Priority,Automation Use,Suggested Tool
+TC_LOGIN_001,Valid login,High,Regression,Selenium / Playwright
+TC_LOGIN_002,Invalid username,High,Regression,Selenium / Playwright
+TC_LOGIN_003,Invalid password,High,Regression,Selenium / Playwright
+TC_LOGIN_005,Empty username,Medium,Validation regression,Selenium / Playwright
+TC_LOGIN_006,Empty password,Medium,Validation regression,Selenium / Playwright
+TC_LOGIN_007,Both empty,Medium,Validation regression,Selenium / Playwright
+TC_LOGIN_008,Password masking,High,UI/security regression,Selenium / Playwright
+TC_LOGIN_009,Forgot Password,Medium,Navigation regression,Selenium / Playwright
+TC_LOGIN_019,Login button,Medium,UI regression,Selenium / Playwright
